@@ -1,7 +1,6 @@
 .git
 .idea
 .aws
-.codex
 target/*
 !target/*.jar
 docs
