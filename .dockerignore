@@ -1,6 +1,5 @@
 .git
 .idea
-.agents
 .aws
 .codex
 target/*
